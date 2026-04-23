@@ -1,0 +1,37 @@
+# AI Software Company — Python 依賴套件
+# 安裝指令：pip install -r requirements.txt
+
+# ── 核心 AI 框架 ──────────────────────────────
+anthropic>=0.40.0              # Anthropic API（Claude）
+langgraph>=0.2.0               # 工作流狀態機
+langchain-anthropic>=0.3.0     # LangChain Anthropic 整合
+langchain-core>=0.3.0          # LangChain 核心
+
+# ── Discord 整合 ──────────────────────────────
+discord.py>=2.3.0              # Discord Bot 框架
+aiohttp>=3.9.0                 # 非同步 HTTP（discord.py 依賴）
+
+# ── 資料處理 ──────────────────────────────────
+python-dotenv>=1.0.0           # 讀取 .env 設定檔
+pydantic>=2.0.0                # 資料驗證
+pydantic-settings>=2.0.0       # 設定管理
+
+# ── 任務與檔案管理 ────────────────────────────
+watchdog>=4.0.0                # 檔案系統監控（FileWatcher）
+aiofiles>=23.0.0               # 非同步檔案讀寫
+PyYAML>=6.0.0                  # YAML 解析（任務文件）
+python-frontmatter>=1.1.0      # 解析 Agent .md 的 YAML frontmatter
+
+# ── Notion 整合 ───────────────────────────────
+notion-client>=2.2.0           # Notion API
+
+# ── Dashboard ─────────────────────────────────
+streamlit>=1.40.0              # 即時監控介面
+plotly>=5.0.0                  # 圖表
+
+# ── 工具 ──────────────────────────────────────
+httpx>=0.27.0                  # 非同步 HTTP 請求
+tenacity>=8.0.0                # 重試機制
+loguru>=0.7.0                  # 日誌管理
+rich>=13.0.0                   # 終端美化輸出
+asyncio-mqtt>=0.16.0           # 非同步支援（可選）
